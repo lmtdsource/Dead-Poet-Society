@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#171426" />
+  <title>Dear Diary</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background"></div>
+  <div class="shade"></div>
+
+  <header class="topbar">
+    <a class="wordmark" href="index.html">little things<span>✳</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#journal">journal</a>
+      <a href="#about">about this space</a>
+    </nav>
+    <span class="date" id="today"></span>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">A PLACE TO KEEP THE MOMENTS</p>
+      <h1>Dear diary,</h1>
+      <p class="intro-copy">Some things are too small to tell the world,<br class="desktop-only" /> but too meaningful to forget.</p>
+      <a class="start-link" href="#journal">turn the page <span>↓</span></a>
+    </section>
+
+    <section class="journal-wrap" id="journal">
+      <div class="paper">
+        <div class="paper-top">
+          <div>
+            <p class="eyebrow ink">A Place of My Own</p>
+            <h2>Today's pages</h2>
+          </div>
+          <span class="paper-mark">vol. 01<br />est. whenever</span>
+        </div>
+
+        <label class="field-label" for="entry-title">A title for this memory</label>
+        <input id="entry-title" class="title-input" maxlength="90" placeholder="A little moment..." />
+
+        <label class="field-label" for="entry-body">Write whatever is on your mind</label>
+        <textarea id="entry-body" placeholder="It doesn't have to be perfect. Start anywhere..."></textarea>
+
+        <div class="entry-actions">
+          <span class="save-note" id="save-note">Saved only in this browser.</span>
+          <button id="save-entry" type="button">save this page ↗</button>
+        </div>
+
+        <div class="rule"></div>
+        <div class="entries-heading">
+          <h3>Little memories</h3>
+          <span id="entry-count">0 pages</span>
+        </div>
+        <div id="entries" class="entries">
+          <p class="empty-state">Your pages will find a home here.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <p class="eyebrow">A NOTE TO MYSELF</p>
+      <p>This space is for unfinished thoughts, favourite memories, quiet days, photographs you may add later, and all the little things that make a life.</p>
+      <span>— end of today's page —</span>
+    </section>
+  </main>
+
+  <footer>made of memories<span>✳</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
